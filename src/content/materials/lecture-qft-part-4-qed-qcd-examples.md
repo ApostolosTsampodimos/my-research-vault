@@ -5,6 +5,7 @@ type: talk
 venue: "FTMC, Vilnius (with Cheng Cheng)"
 pdf: /assets/pdfs/lecture-qft-part-4-qed-qcd-examples.pdf
 thumbnail: /assets/thumbnails/lecture-qft-part-4-qed-qcd-examples.jpg
+pdfExpanded: /assets/pdfs/lecture-qft-part-4-qed-qcd-examples-expanded.pdf
 abstract: >
   This is the fourth part of a short lecture series, given together with my
   fellow PhD student Cheng Cheng, introducing the basic concepts needed to catch

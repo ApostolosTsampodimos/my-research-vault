@@ -5,6 +5,7 @@ type: talk
 venue: "FTMC, Vilnius (with Cheng Cheng)"
 pdf: /assets/pdfs/lecture-qft-part-2-eightfold-way.pdf
 thumbnail: /assets/thumbnails/lecture-qft-part-2-eightfold-way.jpg
+pdfExpanded: /assets/pdfs/lecture-qft-part-2-eightfold-way-expanded.pdf
 abstract: >
   This is the second part of a short lecture series, given together with my
   fellow PhD student Cheng Cheng, introducing the basic concepts needed to catch
